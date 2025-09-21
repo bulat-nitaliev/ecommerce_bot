@@ -5,9 +5,16 @@ from pathlib import Path
 
 class Settings(BaseSettings):
     BOT_TOKEN: str
-    DATABASE_URL: str
-    WEBHOOK_URL: Optional[str] = "http://localhost:8000"  # для интеграции с API (опционально)
+    DB_NAME: str
+    DB_USER: str
+    DB_PASSWORD: str 
+    DB_HOST: str
+    DB_PORT: str
     ADMIN_IDS: list[int]  = [942913569,]
+
+    @property
+    def get_db_url(self):
+        return f'postgresql+asyncpg://{self.DB_USER}:{self.DB_PASSWORD}@{self.DB_HOST}:{self.DB_PORT}/{self.DB_NAME}'
 
     class Config:
         env_file = Path(".env")

@@ -4,7 +4,7 @@ from config import settings
 
 # Создаём асинхронный движок
 engine = create_async_engine(
-    settings.DATABASE_URL,
+    settings.get_db_url,
     echo=False,  # можно True для дебага
     future=True,
 )
