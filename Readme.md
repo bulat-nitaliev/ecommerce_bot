@@ -38,7 +38,7 @@ FSM: Встроенный в aiogram для многошаговых сцена�
 1. Клонирование репозитория
 
 ```
-git clone https://github.com/yourusername/ecommerce_bot.git
+git clone https://github.com/bulat-nitaliev/ecommerce_bot.git
 cd ecommerce_bot
 ```
 
@@ -59,7 +59,7 @@ pip install -r requirements.txt 3. Настройка окружения
 Создайте файл .env в корне проекта:
 
 ```
-BOT_TOKEN=1234567890:ABCdefGHIjklMNOpqrSTUvwxYZ
+BOT_TOKEN=1234567890:ABCdefGHIjklssssaMNOpqrSTUvwxYZ
 DATABASE_URL=postgresql+asyncpg://postgres:password@localhost:5432/ecommerce_db
 ADMIN_IDS=[123456789, 987654321] # Замените на свои Telegram ID
 ```
