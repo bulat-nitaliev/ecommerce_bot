@@ -56,13 +56,7 @@ venv\Scripts\activate # Windows
 pip install -r requirements.txt 3. Настройка окружения
 ```
 
-Создайте файл .env в корне проекта:
-
-```
-BOT_TOKEN=1234567890:ABCdefGHIjklssssaMNOpqrSTUvwxYZ
-DATABASE_URL=postgresql+asyncpg://postgres:password@localhost:5432/ecommerce_db
-ADMIN_IDS=[123456789, 987654321] # Замените на свои Telegram ID
-```
+Создайте файл .env в корне проекта как .env.example:
 
 #### 💡 Как узнать свой Telegram ID? — напишите боту @userinfobot
 
@@ -255,3 +249,8 @@ MIT License — используйте, модифицируйте, внедря
 #### 📍 Отправка геолокации для адреса доставки
 
 #### 📈 Аналитика продаж в админке
+
+![alt text](bot/utils/menu.png)
+![alt text](bot/utils/cart.png)
+![alt text](bot/utils/catalog.png)
+![alt text](bot/utils/admin.png)
